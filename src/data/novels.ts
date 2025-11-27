@@ -31,7 +31,7 @@ export const novels: Novel[] = [
     author: 'Herman Melville',
     cover: new URL('./image10.jpg', import.meta.url).href,
     description: 'The narrative of Captain Ahab\'s obsessive quest for the white whale, Moby Dick.',
-    content: "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation.",
+    content: "Call me Ishmael. Some years ago-never mind how long precisely-having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation.",
     genre: 'Adventure',
     year: '1851'
   },
